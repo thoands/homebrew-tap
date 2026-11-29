@@ -1,6 +1,6 @@
 cask "recallnor" do
-  version "1.1.0"
-  sha256 "1d1806a630d50ee5c347103949ed1aee4d43db93780f5c31d3f8d71736617bcc"
+  version "1.1.1"
+  sha256 "e9ad8c3763a9d8cb25bc1b5127b08bdf661ee21bb9045a361e11fb482279939e"
 
   url "https://recallnor.com/download/Recallnor-#{version}.dmg"
   name "Recallnor"
