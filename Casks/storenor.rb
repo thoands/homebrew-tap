@@ -1,6 +1,6 @@
 cask "storenor" do
-  version "1.1.1"
-  sha256 "6fc1c351b9a4a77261d44558beb5e2b41debc7078a7b26f2df3fe99b5c9b76d3"
+  version "1.2.0"
+  sha256 "feffb14524ee3d9f43b4c95591804f3f675e0ed5d30186c9ba0a84ffa32d038f"
 
   url "https://storenor.de/download/Storenor-#{version}.dmg"
   name "Storenor"
