@@ -1,10 +1,10 @@
 cask "recallnor" do
-  version "1.2.0"
-  sha256 "a8cf1c923fa28bba3097ba9ab6f183743179d0fbcafa3c73de4226a2d619f61f"
+  version "2.0.0"
+  sha256 "be77d44988d18fba54c39de666acd398ff2c5533b75b33721a03fc2a6a53ba5a"
 
   url "https://recallnor.com/download/Recallnor-#{version}.dmg"
   name "Recallnor"
-  desc "Search, favourite and hand over your Claude Code chat history"
+  desc "Keeps, searches and restores Claude Code sessions"
   homepage "https://recallnor.com/"
 
   livecheck do
